@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hoooplaaa.space/sitemap.xml
